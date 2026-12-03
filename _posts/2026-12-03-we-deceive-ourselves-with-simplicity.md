@@ -20,8 +20,6 @@ sources:
     url: "https://calteches.library.caltech.edu/51/2/CargoCult.htm"
 ---
 
-Before writing anything for this post, the phrase I started with in my mind was "deception is simplicity." It's a bad way to state the point, but I still like it for how it convicts me to view myself honestly. When I chose a personal brand and professional focus, I had to decide what I valued more, and I chose clarity above anything. Oddly enough, I've spent a while since then working out why.
-
 People crave the binary answer. In business logic, troubleshooting, technical tradeoffs, cost and value analysis, risk assessment, and architecture, the truth tends to be more complex than anyone in the room imagined. Yet the reflex is to grab the nearest simple "truth" that floats by, because it gives us confidence by letting us escape the complexity, whether or not we know we're fooling ourselves. Anyone who wants to deceive us is best served by simplicity. People accept it, and they often fight for it.
 
 ## "It's Simple" Is the Easiest Thing to Say
