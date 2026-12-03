@@ -66,6 +66,7 @@ npx -y pagefind@1.5.2 --site _site
 Gems, Ruby, npm tools, and browser JS never upgrade without an intentional edit. GitHub's own actions are the deliberate exception:
 - **Gems:** `Gemfile.lock` is committed and is the pin; CI installs from it and refuses anything else. It lists both `x64-mingw-ucrt` and `x86_64-linux`. The `Gemfile` states acceptable ranges, not exact versions (except `github-pages`, which fixes the whole Jekyll stack).
 - **Ruby:** CI's `ruby-version` in `.github/workflows/jekyll.yml` must satisfy the locked gems. It need not match your local patch version.
+- **Runner image:** `runs-on` names an exact image (`ubuntu-24.04`), never `ubuntu-latest`. When `ubuntu-latest` moved to 26.04, setup-ruby had no prebuilt binary for the pinned Ruby there, and the build failed with a 404. To move to a newer image, check that setup-ruby supports the Ruby version on it, or bump Ruby along with the image.
 - **GitHub Actions:** GitHub's own `actions/*` use major tags (`@v4`) so they receive security and runtime fixes. Third-party actions (`ruby/setup-ruby`) are pinned to a commit SHA with the tag in a trailing comment.
 - **npm tools (via `npx`):** `package@x.y.z`, never a range or `latest`, in the workflow and in documented commands.
 - **Browser JS:** vendored into `assets/js/` with the version in the filename or header (D3 is `d3.v7.min.js`, v7.9.0), never loaded from a CDN.
