@@ -105,6 +105,7 @@ Prefer "tend to", "might", "can", "often", "rarely" over absolute constructions.
 - Ensure section titles accurately reflect their content
 - If a point can be made in fewer words, do so
 - Watch for missing articles ("a", "the"), especially around nominalized verbs: ❌ "masquerading as process" → ✅ "masquerading as a process"; ❌ "made expected failures high-frequency" → ✅ "made expected failures more frequent". Not mechanically checkable — there's no reliable literal pattern for a missing article, so this is a self-review item, not a grep target.
+- Treat "test" as a default to question, not a word to ban. AI-generated prose reaches for it as an all-purpose frame ("the test is whether", "the test between them", "a simple test"), and a more exact phrase usually works better: what separates them, how to tell, the sign, the deciding question. Keep it when something is literally being tested (code, a hypothesis, a candidate). Not a grep target, because most uses on a technical site are legitimate.
 
 **CRITICAL: Never fabricate personal experiences**:
 - Do not write "I've watched...", "I've seen...", "I've observed..." unless the user explicitly provided those experiences
@@ -255,7 +256,7 @@ Every sentence must earn its place. The most common way sentences fail is by res
 
 The combined opener restates what the elaboration is about to show. It adds nothing and creates a pattern of merge-then-separate that reads as stalling.
 
-**The test**: After drafting, read each sentence and ask — does this add something the surrounding prose doesn't already say? If not, cut it.
+**How to check**: After drafting, read each sentence and ask — does this add something the surrounding prose doesn't already say? If not, cut it.
 
 ### Avoid Choppy and Generic Content
 

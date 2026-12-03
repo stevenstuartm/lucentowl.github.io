@@ -32,9 +32,11 @@ People reach for the word "simple" because the word is easy. It roughly conveys 
 
 Clarity is about how a truth is presented. A clear explanation gives a usable shape and marks what it leaves out: "there's more here, but this is the part that matters for this decision." It serves the listener's understanding.
 
-Simplicity, the kind this post is about, is a claim about the truth itself, that nothing more exists. It serves the comfort of whoever holds it. Clarity is a map with its edges marked. Simplicity is a map that claims to be the territory, the confusion Alfred Korzybski warned against when he wrote that the map is not the territory.
+Simplicity, the kind this post is about, is a claim about the truth itself, that nothing more exists. It serves the comfort of whoever holds it.
 
-The test between them is whether the answer admits there's more to the story, even if it postpones it.
+The distinction is older than software. In 1933, Alfred Korzybski, a scholar who studied how language shapes thinking, wrote that "the map is not the territory." Every description leaves something out, and the trouble starts when we forget that it does. Clarity is a map with its edges marked. Simplicity is a map that claims to be the territory.
+
+What separates them is whether the answer admits there's more to the story, even if it postpones it.
 
 ### Simplifying for an Audience Is Clarity
 
@@ -48,9 +50,9 @@ A design with fewer parts that fully does the job has earned its small size. A d
 
 ## Occam's Razor Is Measured Against the Evidence
 
-Occam's razor looks like a defense of the simple answer. It isn't. The usual statement says not to multiply entities beyond necessity, and the operative words are "beyond necessity." Necessity is set by the evidence. The razor compares explanations that each account for all the facts, and among those it prefers the one with the fewest unsupported leaps, as the default until further investigation says otherwise.
+Occam's razor looks like a defense of the simple answer. It isn't. In plain terms, it says not to assume more causes than you need to explain what you see. The weight falls on "need," and the evidence decides what you need. The razor compares explanations that each account for all the facts, and among those it prefers the one with the fewest unsupported leaps, as the default until further investigation says otherwise.
 
-A simple answer that drops the inconvenient fact isn't parsimonious. It's incomplete. Occam doesn't avoid complexity. It requires looking at a fuller set of facts and causes than the surface answer did, and that digging is exactly what the surface answer lets us skip. People ignore even Occam because applying it honestly takes work.
+A simple answer that drops the inconvenient fact isn't what the razor prefers. It's incomplete. Occam doesn't avoid complexity. It requires looking at a fuller set of facts and causes than the surface answer did, and that digging is exactly what the surface answer lets us skip. People ignore even Occam because applying it honestly takes work.
 
 ## Why We Accept the Simple Answer
 
@@ -104,12 +106,11 @@ Memory is the wrong place to keep that list. Written down, as an open item on th
 
 ## Four Questions for the Answer You're Holding
 
-The simple answer and the clear one can sound identical, and the obvious answer is often the right one. These questions don't reject it. They check whether it was earned. Ask them at a set point, such as before an answer goes into the incident record or the decision log, so the check doesn't wait on someone feeling doubt:
+You can't tell a simple answer from a clear one by how it sounds, and plenty of obvious answers turn out to be right. So these questions don't reject the answer you're holding. They check whether it was earned. Ask them at a set point, such as before an answer goes into the incident record or the decision log, so the check doesn't wait on someone feeling doubt:
 
 - **Does it account for the inconvenient observation?** If one fact doesn't fit, the answer is incomplete, however confident everyone is.
 - **Can you say what would prove it wrong?** An answer with no way to fail isn't an explanation. It's a resting place.
 - **Did it arrive before the investigation or after it?** The simple answer often shows up first and then recruits evidence.
-- **Is its main appeal that everyone can stop looking?** If the strongest thing about an answer is how good it feels to have one, that feeling is the warning.
 
 ## The Easiest Person to Fool
 
