@@ -20,7 +20,7 @@ sources:
     url: "https://calteches.library.caltech.edu/51/2/CargoCult.htm"
 ---
 
-People crave the binary answer. In business logic, troubleshooting, technical tradeoffs, cost and value analysis, risk assessment, and architecture, the truth tends to be more complex than anyone in the room imagined. Yet the reflex is to grab the nearest simple "truth" that floats by, because it gives us confidence by letting us escape the complexity, whether or not we know we're fooling ourselves. Anyone who wants to deceive us is best served by simplicity. People accept it, and they often fight for it.
+Engineers and the businesses they build for crave the binary answer. In project management, production troubleshooting, quality control, and software architecture, the truth tends to be more complex than anyone in the room imagined. Yet the reflex is to grab the nearest simple "truth" that floats by, because it gives us confidence by letting us escape the complexity, whether or not we know we're fooling ourselves. That reflex makes teams easy to mislead. They accept the simple answer, and they often fight for it.
 
 ## "It's Simple" Is the Easiest Thing to Say
 
@@ -104,7 +104,7 @@ The pressure to be productive pushes focus toward simplicity, because carrying t
 
 Memory is the wrong place to keep that list. Written down, as an open item on the incident or a line in the decision record, it survives without anyone having to carry it. The record needs more than the conclusion, though. Yesterday's clear decision becomes today's simple answer once its reasons are forgotten, and "we chose X" hardens into "X is right." Write down what the decision rested on, so that when the circumstances or the available options change, the decision can be reopened instead of defended.
 
-## Four Questions for the Answer You're Holding
+## Questions for the Answer You're Holding
 
 You can't tell a simple answer from a clear one by how it sounds, and plenty of obvious answers turn out to be right. So these questions don't reject the answer you're holding. They check whether it was earned. Ask them at a set point, such as before an answer goes into the incident record or the decision log, so the check doesn't wait on someone feeling doubt:
 
