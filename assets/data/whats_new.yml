@@ -17,6 +17,13 @@
 #   note    one sentence on why it's worth reading
 #   links   optional { title, url } links shown as rows under the card
 
+- id: deceive-ourselves-with-simplicity
+  change: new
+  type: post
+  title: "Engineers Deceive Themselves With Simplicity"
+  url: /blog/2026/12/03/we-deceive-ourselves-with-simplicity.html
+  note: "Simple answers often win because they end the discomfort of not knowing, and the self-deception looks different for juniors grabbing the surface answer than for seniors copying someone else's finished one."
+
 - id: graphql-persisted-queries
   change: new
   type: post

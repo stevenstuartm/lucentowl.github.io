@@ -42,6 +42,7 @@ Produces new ideas, scores them, and places each one in the backlog or review.
    - restates a published post, a list entry, or a declined idea (compare theses, not titles)
    - only applies one of the site's principles (a throughline move, committed position, or owned framework) to a new domain that the earlier posts already cover in spirit, without a mechanism or finding the principle alone would not predict
    - contradicts a committed position without a deliberate reversal, which must be noted
+   - only unifies well-known incidents or bugs under one mechanism, when the incidents are individually famous or the mechanism already has a name (the rubric's unification test, 2026-11-22). The mechanism itself has to be news to most practitioners in the domain
    - borrows a framework, score, or coined term without naming the source (see [`derivation-check.md`](../content/derivation-check.md)); name the prior art in the Note instead
 4. **Check the evidence leads.** When web search is available, confirm that each named lead exists and that its author, year, and venue are right. Mark any lead you can't confirm as "(unverified)". This checks that the leads are real, not that the hypothesis holds. The investigation belongs to the post.
 5. **Score** each survivor against the rubric, and record the reader's check for any U of 4 or 5.

@@ -209,6 +209,8 @@ A new post should extend these or reverse one deliberately and say so, as the ex
 - "Tech debt" should be replaced with Corrections, Optimizations, and Re-Alignments.
 - Work should be organized around completing shaped features, not sprints.
 - Spend design time in proportion to how expensive a decision is to reverse.
+- Awareness doesn't stop plan continuation bias; build stops into the work so stopping doesn't wait on noticing.
+- The root under the decision posts: people take whatever ends the thinking (an answer, a plan), not what the evidence supports. Clarity admits there is more and still acts; simplicity claims there is nothing more. The counter is structural (decide on what you can see, write down what each decision rests on and set aside, reopen it when that changes, check before defending), never "notice harder."
 - Package updates are investments decided on value and risk, not hygiene.
 - TDD's value is testing assumptions about the need.
 - AI hollows out the middle of engineering skill; judgment becomes the bottleneck.
